@@ -1,0 +1,201 @@
+# Architect NPC Structure Costs
+# Complete material requirements for all 18+ structures
+
+## Residential Buildings
+
+### Mansion (25x25x26 blocks)
+- Emeralds: 50
+- Stone Bricks: 400
+- Glass: 80
+- Oak Planks: 300
+- Oak Stairs: 150
+- Torches: 40
+- Total Materials: ~1,247 blocks
+- Build Time: 90 seconds
+
+### Townhouse (17x17x21 blocks)
+- Emeralds: 25
+- Stone: 200
+- Cobblestone: 250
+- Glass: 60
+- Oak Planks: 200
+- Oak Stairs: 80
+- Torches: 35
+- Total Materials: ~847 blocks
+- Build Time: 60 seconds
+
+### Cottage (13x13x15 blocks)
+- Emeralds: 15
+- Spruce Planks: 150
+- Glass: 40
+- Oak Planks: 100
+- Oak Stairs: 60
+- Torches: 25
+- Total Materials: ~456 blocks
+- Build Time: 40 seconds
+
+### Skyscraper (18x18x48 blocks)
+- Emeralds: 100
+- Concrete: 800
+- Glass: 200
+- Oak Planks: 600
+- Stone Stairs: 300
+- Torches: 80
+- Total Materials: ~2,847 blocks
+- Build Time: 120 seconds
+
+## Agricultural Structures
+
+### Farm (27x27x9 blocks)
+- Emeralds: 30
+- Dirt: 400
+- Stone: 200
+- Oak Planks: 150
+- Water Buckets: 8
+- Hoppers: 12
+- Total Materials: ~892 blocks + crops
+- Build Time: 30 seconds
+
+### Greenhouse (17x17x9 blocks)
+- Emeralds: 20
+- Stone Bricks: 250
+- Glass: 200
+- Oak Planks: 100
+- Hoppers: 8
+- Redstone Lamps: 16
+- Total Materials: ~634 blocks + plants
+- Build Time: 23 seconds
+
+### Apiary (15x15x14 blocks)
+- Emeralds: 18
+- Stone: 150
+- Spruce Planks: 200
+- Glass: 80
+- Bee Hives: 8
+- Flowers: 64
+- Total Materials: ~723 blocks + flowers
+- Build Time: 20 seconds
+
+### Livestock Pen (25x25x12 blocks)
+- Emeralds: 25
+- Dirt: 300
+- Oak Planks: 250
+- Fence Gates: 16
+- Stone: 200
+- Torches: 40
+- Total Materials: ~1,234 blocks
+- Build Time: 25 seconds
+
+## Industrial/Utility Structures
+
+### XP Grinder (25x25x26 blocks)
+- Emeralds: 40
+- Stone: 500
+- Cobblestone: 300
+- Water Buckets: 4
+- Hoppers: 16
+- Redstone Components: 24
+- Total Materials: ~1,156 blocks + redstone
+- Build Time: 60 seconds
+
+### Smeltery (17x17x16 blocks)
+- Emeralds: 35
+- Stone Bricks: 400
+- Iron Blocks: 200
+- Furnaces: 16
+- Hoppers: 8
+- Torches: 30
+- Total Materials: ~1,234 blocks + redstone
+- Build Time: 45 seconds
+
+### Storage Unit (13x13x12 blocks)
+- Emeralds: 30
+- Iron Blocks: 300
+- Chests: 25
+- Hoppers: 25
+- Droppers: 25
+- Redstone Components: 20
+- Total Materials: ~892 blocks + redstone
+- Build Time: 38 seconds
+
+### Brewery (15x15x17 blocks)
+- Emeralds: 22
+- Oak Planks: 300
+- Brewing Stands: 6
+- Cauldrons: 8
+- Glass: 100
+- Farmland: 64
+- Total Materials: ~847 blocks + plants
+- Build Time: 30 seconds
+
+## Decorative/Community Structures
+
+### Village Extension (25x25x20 blocks)
+- Emeralds: 60
+- Stone Bricks: 600
+- Cobblestone: 400
+- Oak Planks: 300
+- Glass: 80
+- Torches: 50
+- Total Materials: ~1,567 blocks
+- Build Time: 90 seconds
+
+### Fountain (17x17x11 blocks)
+- Emeralds: 25
+- Stone Bricks: 300
+- Diamond Blocks: 4
+- Water Buckets: 12
+- Oak Planks: 100
+- Torches: 16
+- Total Materials: ~634 blocks + water
+- Build Time: 25 seconds
+
+### Tower (15x15x65 blocks)
+- Emeralds: 80
+- Stone: 800
+- Oak Planks: 200
+- Glass: 60
+- Beacon: 1
+- Torches: 60
+- Total Materials: ~1,234 blocks
+- Build Time: 50 seconds
+
+### Dock (22x22x18 blocks)
+- Emeralds: 45
+- Oak Planks: 500
+- Spruce Planks: 300
+- Stone: 200
+- Boats: 6
+- Torches: 40
+- Total Materials: ~1,156 blocks + boats
+- Build Time: 40 seconds
+
+## Game Mechanic Structures
+
+### Enchanting Room (17x17x13 blocks)
+- Emeralds: 40
+- Quartz Blocks: 300
+- Enchanting Tables: 9
+- Bookshelves: 64
+- Glowstone: 80
+- Diamond Blocks: 16
+- Total Materials: ~1,089 blocks + magical
+- Build Time: 35 seconds
+
+### Nether Portal Hub (15x15x12 blocks)
+- Emeralds: 30
+- Obsidian: 200
+- Stone Bricks: 400
+- Redstone Components: 30
+- Safety Equipment: 16
+- Torches: 20
+- Total Materials: ~847 blocks + obsidian
+- Build Time: 30 seconds
+
+## Material Categories
+- **Emeralds**: Primary currency (150 total for all structures)
+- **Common Materials**: Stone, dirt, oak planks, cobblestone
+- **Building Materials**: Glass, stone bricks, concrete
+- **Special Materials**: Quartz, obsidian, diamond blocks
+- **Functional Items**: Chests, furnaces, brewing stands, enchanting tables
+- **Redstone Components**: Hoppers, droppers, redstone lamps, comparators

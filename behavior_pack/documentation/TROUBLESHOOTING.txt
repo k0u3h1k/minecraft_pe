@@ -1,0 +1,286 @@
+# Architect NPC Behavior Pack - Troubleshooting Guide
+# Common issues and their solutions
+
+## Installation Issues
+
+### Pack Not Loading
+**Problem**: Behavior pack doesn't appear in the world's behavior packs list
+
+**Solutions**:
+1. Check that `manifest.json` is in the root of the behavior pack folder
+2. Verify manifest format version is 1.21.0 or compatible
+3. Ensure UUIDs are unique and properly formatted
+4. Check that all required files are present
+
+### NPCs Not Spawning
+**Problem**: Architect NPCs don't appear when summoned
+
+**Solutions**:
+1. Run `/function architect:init` to initialize scoreboards
+2. Check that `entities/architect_npc.json` is properly formatted
+3. Verify entity identifier matches exactly: `architect:npc`
+4. Ensure behavior pack is enabled in world settings
+
+### Functions Not Working
+**Problem**: Function commands return errors or don't execute
+
+**Solutions**:
+1. Check function file names match exactly (case-sensitive)
+2. Verify all function files are in `functions/` directory
+3. Ensure proper .mcfunction file extension
+4. Run initialization function: `/function architect:init`
+
+## Gameplay Issues
+
+### NPCs Not Following
+**Problem**: NPCs don't follow when holding emeralds
+
+**Solutions**:
+1. Hold emerald in **mainhand** slot specifically
+2. Check emerald detection function is running
+3. Verify `hasitem` component is working
+4. Ensure NPC has `follow_target` behavior enabled
+
+### Build Menu Not Opening
+**Problem**: Clicking NPC doesn't open dialogue
+
+**Solutions**:
+1. Check `interact` component in entity definition
+2. Verify dialogue functions are present
+3. Ensure proper trigger event configuration
+4. Check distance requirement (must be within range)
+
+### Materials Not Being Deducted
+**Problem**: Builds complete without checking materials
+
+**Solutions**:
+1. Verify `payment_check.mcfunction` is working
+2. Check inventory check functions
+3. Ensure material requirements are properly set
+4. Test with insufficient materials
+
+## Performance Issues
+
+### Server Lag During Builds
+**Problem**: Game lags when building large structures
+
+**Solutions**:
+1. Reduce animation speed settings
+2. Use rapid build mode for testing
+3. Optimize terrain clearing operations
+4. Check tick usage with performance monitor
+
+### Commands Timing Out
+**Problem**: Function commands take too long
+
+**Solutions**:
+1. Break large builds into smaller chunks
+2. Use batch operations where possible
+3. Reduce particle effects
+4. Enable performance optimization mode
+
+### Memory Issues
+**Problem**: Out of memory during complex builds
+
+**Solutions**:
+1. Clear build queues before large operations
+2. Disable unused features
+3. Restart server if needed
+4. Reduce concurrent builds limit
+
+## Multi-Player Issues
+
+### NPC Ownership Conflicts
+**Problem**: Multiple players claiming same NPC
+
+**Solutions**:
+1. Each player needs their own NPC
+2. Check ownership tracking system
+3. Use separate queues per player
+4. Reset ownership if corrupted
+
+### Build Queue Conflicts
+**Problem**: Queue system doesn't work with multiple players
+
+**Solutions**:
+1. Verify player-specific queue functions
+2. Check scoreboard player separation
+3. Ensure independent queue tracking
+4. Clear and restart queue system
+
+## Structure Build Issues
+
+### Builds Incomplete or Broken
+**Problem**: Structures don't build correctly
+
+**Solutions**:
+1. Check build functions for syntax errors
+2. Verify block placement coordinates
+3. Ensure proper block types are available
+4. Test with simpler structures first
+
+### Terrain Clearing Problems
+**Problem**: Terrain doesn't clear properly
+
+**Solutions**:
+1. Check terrain clear function
+2. Verify area dimensions aren't too large
+3. Ensure proper permission levels
+4. Test on different terrain types
+
+### Structure Positioning Issues
+**Problem**: Structures build in wrong locations
+
+**Solutions**:
+1. Verify origin point system
+2. Check coordinate calculations
+3. Ensure proper relative positioning
+4. Test with smaller structures
+
+## Function Debugging
+
+### Function Not Executing
+**Problem**: Specific function doesn't run
+
+**Debug Steps**:
+1. Test function manually: `/function architect:function_name`
+2. Check for syntax errors in file
+3. Verify function is called from main loop
+4. Check tag assignments
+
+### Scoreboard Issues
+**Problem**: Scoreboard objectives not working
+
+**Solutions**:
+1. Re-run initialization: `/function architect:init`
+2. Check objective names match exactly
+3. Verify scoreboard operations are valid
+4. Reset objectives if corrupted
+
+### Tag System Problems
+**Problem**: Tags not being set or removed
+
+**Solutions**:
+1. Check tag syntax in functions
+2. Verify tag scope (player vs entity)
+3. Ensure proper conditional logic
+4. Test individual tag operations
+
+## Common Error Messages
+
+### "Function not found"
+- Function file doesn't exist or wrong name
+- Check file location and extension
+
+### "Invalid selector"
+- Entity or player selector syntax error
+- Check @a, @e, @s usage and parameters
+
+### "Scoreboard operation failed"
+- Invalid scoreboard objective or player
+- Check objective exists and player has score
+
+### "Permission denied"
+- Need operator permissions
+- Run from server console or give operator status
+
+## Performance Optimization
+
+### Reducing Tick Usage
+1. Lower animation speeds
+2. Reduce particle effects
+3. Use rapid build mode for testing
+4. Limit concurrent operations
+
+### Memory Management
+1. Clear unused data regularly
+2. Optimize large structure builds
+3. Use batch operations
+4. Monitor memory usage
+
+### Command Optimization
+1. Use efficient selectors
+2. Minimize redundant operations
+3. Batch similar commands
+4. Cache frequently used data
+
+## Recovery Procedures
+
+### System Reset
+1. Run `/function architect:init`
+2. Clear all scoreboards
+3. Remove all tags
+4. Restart NPC systems
+
+### Data Corruption Recovery
+1. Clear build queues
+2. Reset player data
+3. Remove corrupted NPCs
+4. Restore from backup if available
+
+### Emergency Cleanup
+1. Stop all builds: `/architect emergency stop`
+2. Remove NPCs: `/architect admin npcs kill`
+3. Clear data: `/architect admin reset`
+4. Reload system: `/architect admin reload`
+
+## Contact and Support
+
+### Debug Information to Collect
+1. Server version and platform
+2. Pack version and build date
+3. Error messages (exact text)
+4. Steps to reproduce issue
+5. Console logs if available
+
+### Testing Environment
+1. Single player test world
+2. Fresh behavior pack copy
+3. Minimal other packs
+4. Default game settings
+
+### Log Analysis
+1. Enable debug mode: `/architect admin debug on`
+2. Reproduce the issue
+3. Check console output
+4. Save relevant logs
+
+## Prevention Tips
+
+### Best Practices
+1. Test in single player first
+2. Start with simple structures
+3. Monitor performance regularly
+4. Keep backups of working configs
+5. Document any custom changes
+
+### Maintenance
+1. Regular system resets
+2. Performance monitoring
+3. Queue cleanup
+4. Data validation
+
+### Updates
+1. Backup before updates
+2. Test new features separately
+3. Verify compatibility
+4. Update documentation
+
+## Version Compatibility
+
+### Minecraft Version
+- Pack designed for Bedrock Edition 1.21+
+- Test on target version before deployment
+- May work on older versions with reduced features
+
+### Platform Compatibility
+- Windows 10/11 (Primary)
+- Mobile devices (Limited performance)
+- Console editions (Basic features only)
+- Education Edition (Full features)
+
+### Dependencies
+- No external dependencies
+- Built-in Bedrock functions only
+- Standard Minecraft blocks/items
+- Compatible with other behavior packs
