@@ -1,0 +1,191 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "architect:npc",
+      "is_spawnable": true,
+      "is_summonable": true,
+      "is_experimental": false
+    },
+    "component_groups": {
+      "following": {
+        "minecraft:behavior.follow_target": {
+          "priority": 1,
+          "speed_multiplier": 1.25,
+          "stop_distance": 2.0,
+          "track_leashed_owner": true
+        }
+      },
+      "idle": {
+        "minecraft:behavior.nothing": {
+          "priority": 1
+        }
+      },
+      "building": {
+        "minecraft:behavior.nothing": {
+          "priority": 1
+        },
+        "minecraft:physics": false
+      },
+      "working": {
+        "minecraft:behavior.nothing": {
+          "priority": 1
+        }
+      }
+    },
+    "components": {
+      "minecraft:type_family": {
+        "family": ["npc", "architect"]
+      },
+      "minecraft:collision_box": {
+        "width": 0.6,
+        "height": 1.8
+      },
+      "minecraft:movement": {
+        "value": 0.3
+      },
+      "minecraft:movement.basic": {},
+      "minecraft:navigation.hover": {
+        "can_pass_doors": false,
+        "can_path_from_air": false,
+        "can_sink": false,
+        "can_path_over_water": true,
+        "can_pass_doors": false,
+        "avoid_water": true
+      },
+      "minecraft:breathable": {
+        "total_supply": 15,
+        "suffocate_time": 0,
+        "ventilation_boost": 0
+      },
+      "minecraft:health": {
+        "value": 20,
+        "max": 20
+      },
+      "minecraft:damage_sensor": {
+        "triggers": [
+          {
+            "cause": "all",
+            "deals_damage": false
+          }
+        ]
+      },
+      "minecraft:pushable": {
+        "is_pushable": true,
+        "is_pushable_by_piston": true,
+        "is_skeleton_avoided": true
+      },
+      "minecraft:push_through": {
+        "value": 1
+      },
+      "minecraft:behavior.float_wander": {
+        "priority": 5,
+        "must_reach": false
+      },
+      "minecraft:behavior.look_at_player": {
+        "priority": 1,
+        "look_distance": 8.0,
+        "probability": 0.02
+      },
+      "minecraft:behavior.random_look_around": {
+        "priority": 6
+      },
+      "minecraft:physics": {},
+      "minecraft:pushable": {
+        "is_pushable": true,
+        "is_pushable_by_piston": true
+      },
+      "minecraft:custom_hit_test": {
+        "hitboxes_pixels": [
+          {
+            "pivot": [0, 1, 0],
+            "width": 1,
+            "height": 2
+          }
+        ]
+      },
+      "minecraft:interact": {
+        "interactions": [
+          {
+            "on_interact": {
+              "event": "architect:open_dialogue",
+              "target": "self"
+            },
+            "use_item": false,
+            "hurt_item": 0,
+            "swing_arm": true,
+            "play_sounds": "ui.button.click",
+            "interact_text": "§e§lArchitect NPC§r\\n§7Click to open build menu"
+          }
+        ]
+      }
+    },
+    "events": {
+      "minecraft:entity_spawned": {
+        "add": {
+          "component_groups": ["idle"]
+        },
+        "sequence": [
+          {
+            "trigger": "architect:initialize_npc"
+          }
+        ]
+      },
+      "architect:start_following": {
+        "remove": {
+          "component_groups": ["idle", "building", "working"]
+        },
+        "add": {
+          "component_groups": ["following"]
+        }
+      },
+      "architect:stop_following": {
+        "remove": {
+          "component_groups": ["following"]
+        },
+        "add": {
+          "component_groups": ["idle"]
+        }
+      },
+      "architect:start_building": {
+        "remove": {
+          "component_groups": ["following", "idle"]
+        },
+        "add": {
+          "component_groups": ["building"]
+        }
+      },
+      "architect:finish_building": {
+        "remove": {
+          "component_groups": ["building"]
+        },
+        "add": {
+          "component_groups": ["idle"]
+        }
+      },
+      "architect:open_dialogue": {
+        "sequence": [
+          {
+            "trigger": "architect:show_main_ui"
+          }
+        ]
+      },
+      "architect:initialize_npc": {
+        "sequence": [
+          {
+            "run_command": {
+              "command": [
+                "scoreboard objectives add architect_queue dummy \"Build Queue\"",
+                "scoreboard objectives add architect_cost dummy \"Build Cost\"",
+                "scoreboard objectives add architect_time dummy \"Build Time\"",
+                "scoreboard objectives add architect_builds dummy \"Total Builds\"",
+                "scoreboard objectives add architect_undo dummy \"Undo Position\"",
+                "scoreboard objectives add architect_status dummy \"NPC Status\""
+              ]
+            }
+          }
+        ]
+      }
+    }
+  }
+}

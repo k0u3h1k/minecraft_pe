@@ -1,0 +1,299 @@
+# Architect NPC Behavior Pack - Admin Commands
+# Complete administrative commands for server management
+
+## Player Commands
+
+### Basic Commands
+```
+/architect help - Show all available commands
+/architect summon - Summon an Architect NPC
+/architect list - List all NPCs
+/architect follow - Toggle follow mode
+```
+
+### Build Commands
+```
+/architect build mansion - Build mansion at current location
+/architect build townhouse - Build townhouse
+/architect build cottage - Build cottage
+/architect build skyscraper - Build skyscraper
+/architect build farm - Build farm
+/architect build greenhouse - Build greenhouse
+/architect build apiary - Build apiary
+/architect build xp_grinder - Build XP grinder
+/architect build smeltery - Build smeltery
+/architect build storage_unit - Build storage unit
+/architect build brewery - Build brewery
+/architect build village_ext - Build village extension
+/architect build fountain - Build fountain
+/architect build tower - Build tower
+/architect build dock - Build dock
+/architect build enchanting_room - Build enchanting room
+/architect build nether_portal_hub - Build nether portal hub
+/architect build livestock_pen - Build livestock pen
+```
+
+### Queue Management
+```
+/architect queue - Show current build queue
+/architect queue add mansion - Add mansion to queue
+/architect queue remove 1 - Remove item from queue position 1
+/architect queue clear - Clear entire queue
+/architect queue pause - Pause current build
+/architect queue resume - Resume paused build
+```
+
+### Settings Commands
+```
+/architect settings - Open settings menu
+/architect settings speed 30 - Set animation speed (10-120 seconds)
+/architect settings auto_collect true - Enable auto material collection
+/architect settings preview false - Disable build previews
+/architect settings skin architect - Change NPC skin
+/architect settings name "John Builder" - Change NPC name
+```
+
+### History & Analytics
+```
+/architect history - Show build history
+/architect history clear - Clear build history
+/architect stats - Show build statistics
+/architect export - Export build data
+```
+
+### Undo & Rollback
+```
+/architect undo - Undo last build
+/architect undo terrain - Restore terrain
+/architect undo 5 - Undo 5 builds back
+/architect undo all - Undo all builds
+```
+
+## Admin-Only Commands
+
+### System Management
+```
+/architect admin reload - Reload behavior pack
+/architect admin reset - Reset all data
+/architect admin debug - Enable debug mode
+/architect admin performance - Performance monitoring
+/architect admin version - Show pack version
+```
+
+### NPC Management
+```
+/architect admin npcs list - List all NPCs
+/architect admin npcs remove_all - Remove all NPCs
+/architect admin npcs kill - Kill all NPCs
+/architect admin npcs reset_owners - Reset NPC ownership
+```
+
+### Build Management
+```
+/architect admin build force mansion - Force build without materials
+/architect admin build rapid - Enable rapid building (no animation)
+/architect admin build cancel_all - Cancel all builds
+/architect admin build freeze - Freeze all builds
+```
+
+### Performance Commands
+```
+/architect admin perf optimize - Optimize performance
+/architect admin perf stats - Performance statistics
+/architect admin perf memory - Memory usage
+/architect admin perf lag_check - Check for lag
+```
+
+### Structure Control
+```
+/architect admin structures enable mansion - Enable mansion structure
+/architect admin structures disable farm - Disable farm structure
+/architect admin structures list - List all structures
+/architect admin structures locked - Lock all structures
+```
+
+### Database Commands
+```
+/architect admin db backup - Backup player data
+/architect admin db restore - Restore from backup
+/architect admin db clean - Clean stale data
+/architect admin db migrate - Run database migrations
+```
+
+### World Commands
+```
+/architect admin world border - Set build world border
+/architect admin world cleanup - Clean up build artifacts
+/architect admin world optimize - Optimize world data
+/architect admin world backup - Create world backup
+```
+
+## Advanced Configuration
+
+### Performance Tuning
+```
+/architect admin config max_builds 10 - Set max concurrent builds
+/architect admin config tick_limit 50 - Set max tick usage
+/architect admin config memory_limit 1024 - Set memory limit
+/architect admin config animation_quality high - Set animation quality
+```
+
+### Feature Flags
+```
+/architect admin features undo true - Enable undo system
+/architect admin features history true - Enable build history
+/architect admin features analytics true - Enable analytics
+/architect admin features multiplayer true - Enable multiplayer support
+```
+
+### Resource Limits
+```
+/architect admin limits materials 1000 - Set material limits
+/architect admin limits queue_size 5 - Set max queue size
+/architect admin limits builds_per_hour 20 - Set build rate limit
+/architect admin limits structures_per_player 50 - Set per-player limits
+```
+
+## Developer Commands
+
+### Testing Commands
+```
+/architect test mansion - Test mansion build
+/architect test performance - Run performance tests
+/architect test all_structures - Test all structures
+/architect test stress - Stress test system
+```
+
+### Debug Commands
+```
+/architect debug on - Enable debug mode
+/architect debug off - Disable debug mode
+/architect debug log - Show debug logs
+/architect debug trace - Enable function tracing
+```
+
+### Development Commands
+```
+/architect dev reload_functions - Reload all functions
+/architect dev hot_reload - Enable hot reload
+/architect dev benchmark - Run benchmarks
+/architect dev profile - Profile performance
+```
+
+## Emergency Commands
+
+### Emergency Stop
+```
+/architect emergency stop - Emergency stop all builds
+/architect emergency reset - Emergency reset system
+/architect emergency kill_npcs - Kill all NPCs immediately
+/architect emergency cleanup - Emergency cleanup
+```
+
+### Recovery Commands
+```
+/architect recover world - Recover world state
+/architect recover data - Recover player data
+/architect recover backup - Restore from backup
+/architect recover last_good - Restore last good state
+```
+
+## Chat Commands for Players
+
+### Quick Actions
+```
+/help architect - Show help
+/summon architect:npc - Summon NPC (if allowed)
+/give @s emerald 1 - Get emerald for following
+/build menu - Open build menu (if available)
+```
+
+### Status Commands
+```
+/architect status - Show NPC status
+/architect queue - Show build queue
+/architect materials - Show available materials
+/architect time - Show estimated build time
+```
+
+## Command Permissions
+
+### Player Permissions
+- Basic commands: All players
+- Build commands: Players with emeralds
+- Queue commands: Players with builds in queue
+- Settings commands: All players
+- History commands: All players
+- Undo commands: Players who own builds
+
+### Admin Permissions
+- All player commands
+- System management commands
+- NPC management commands
+- Performance commands
+- Structure control commands
+- Database commands
+- World commands
+- Emergency commands
+
+### Developer Permissions
+- All admin commands
+- Testing commands
+- Debug commands
+- Development commands
+
+## Command Examples
+
+### Basic Workflow
+```
+# 1. Get an emerald
+/give @s emerald 1
+
+# 2. Hold emerald to make NPC follow
+# (Hold in mainhand)
+
+# 3. Set origin point
+# (Drop emerald near desired build location)
+
+# 4. Open build menu
+# (Click NPC)
+
+# 5. Select structure
+# (Choose from menu)
+
+# 6. Confirm build
+# (Approve in dialog)
+```
+
+### Admin Workflow
+```
+# 1. Enable debug mode
+/architect admin debug on
+
+# 2. Summon test NPC
+/architect summon
+
+# 3. Test structure
+/architect test mansion
+
+# 4. Check performance
+/architect admin perf stats
+
+# 5. Disable debug mode
+/architect admin debug off
+```
+
+### Emergency Recovery
+```
+# 1. Emergency stop all builds
+/architect emergency stop
+
+# 2. Clean up world
+/architect admin world cleanup
+
+# 3. Restore from backup if needed
+/architect admin recover backup
+
+# 4. Reset system if necessary
+/architect admin reset
+```

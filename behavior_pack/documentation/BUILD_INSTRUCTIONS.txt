@@ -1,0 +1,268 @@
+# Architect NPC Behavior Pack - Build Instructions
+# Complete installation and setup guide
+
+## Quick Start Guide
+
+### 1. Installation
+1. Copy the `behavior_pack` folder to your Minecraft Bedrock world's behavior pack directory
+2. Enable the behavior pack in your world settings
+3. Restart your world to load the pack
+
+### 2. Basic Usage
+1. Run `/function architect:init` to initialize the system
+2. Summon an Architect NPC: `/summon architect:npc`
+3. Hold an emerald in your mainhand to make NPCs follow you
+4. Drop the emerald near your desired build location to set origin point
+5. Click the NPC to open the build menu
+6. Select a structure and confirm the build
+
+## System Requirements
+
+### Minimum Requirements
+- Minecraft Bedrock Edition 1.21.0 or later
+- Behavior Pack support enabled
+- At least 1GB free world space
+- Operator permissions for full features
+
+### Recommended Requirements
+- Dedicated server or local world
+- Multiple emeralds for building
+- Sufficient materials in inventory
+- Backup system for important worlds
+
+## Detailed Setup Process
+
+### Step 1: Environment Preparation
+1. **Backup Your World**
+   - Always backup before installing new packs
+   - Copy world files to safe location
+   - Test in single-player first
+
+2. **Enable Behavior Packs**
+   - Open world settings in Minecraft
+   - Navigate to "Behavior Packs"
+   - Enable "Architect NPC Behavior Pack"
+   - Confirm and restart world
+
+3. **Initialize System**
+   - Use operator console or command block
+   - Run: `/function architect:init`
+   - Verify scoreboard objectives are created
+
+### Step 2: NPC Management
+1. **Summoning NPCs**
+   - Single player: `/summon architect:npc`
+   - Multi-player: Each player can summon their own NPC
+   - NPCs spawn with default builder skin
+
+2. **NPC Positioning**
+   - NPCs follow players holding emeralds
+   - Set build origin by dropping emerald
+   - Origin becomes the build anchor point
+
+### Step 3: Building System
+1. **Build Queue Management**
+   - Queue up to 5 structures per player
+   - Builds execute sequentially
+   - Pause/resume individual builds
+
+2. **Material System**
+   - Each structure has specific requirements
+   - System checks inventory before building
+   - Optional auto-collection from nearby chests
+
+3. **Animation Control**
+   - Customizable build speeds (10-120 seconds)
+   - Visual progress indicators
+   - Performance optimization modes
+
+## Feature Overview
+
+### Core Features
+- **18+ Preset Structures**: From small cottages to massive skyscrapers
+- **Emerald Following**: NPCs follow players holding emeralds
+- **Smart Building**: Terrain clearing, foundation setup, structure placement
+- **Queue System**: Schedule multiple builds
+- **Material Validation**: Check requirements before building
+- **Build Previews**: See dimensions and costs
+- **History Tracking**: Last 5 builds with timestamps
+- **Undo System**: Rollback recent changes
+
+### Advanced Features
+- **Multi-Player Support**: Independent NPCs per player
+- **Admin Panel**: Full server management tools
+- **Performance Monitoring**: Optimize for large builds
+- **Animation Control**: Adjustable speed and effects
+- **Dialogue System**: User-friendly interface
+- **Error Handling**: Graceful failure recovery
+
+### Structure Categories
+1. **Residential**: Mansion, Townhouse, Cottage, Skyscraper
+2. **Agricultural**: Farm, Greenhouse, Apiary, Livestock Pen
+3. **Industrial**: XP Grinder, Smeltery, Storage Unit, Brewery
+4. **Decorative**: Village Extension, Fountain, Tower, Dock
+5. **Game Mechanics**: Enchanting Room, Nether Portal Hub
+
+## Configuration Options
+
+### Player Settings
+```
+Animation Speed: 10-120 seconds (default: 30)
+Auto-collect Materials: true/false (default: false)
+Build Previews: true/false (default: true)
+NPC Skin: builder/architect/worker/engineer (default: builder)
+```
+
+### Admin Settings
+```
+Max Concurrent Builds: 1-10 (default: 3)
+Performance Mode: balanced/performance/quality (default: balanced)
+Debug Logging: true/false (default: false)
+Rapid Build: true/false (default: false)
+```
+
+### Server Optimization
+```
+Tick Usage Limit: 10-50% (default: 30%)
+Memory Limit: 512-2048 MB (default: 1024 MB)
+Queue Size Limit: 1-10 (default: 5)
+Max Structure Size: small/medium/large (default: medium)
+```
+
+## Usage Examples
+
+### Basic Building Workflow
+```
+1. Prepare materials (emeralds + structure materials)
+2. Hold emerald in mainhand to attract NPC
+3. Walk to desired build location
+4. Drop emerald to set origin point
+5. Click NPC to open build menu
+6. Select structure from categories
+7. Review preview and costs
+8. Confirm build to start construction
+9. Watch progress and wait for completion
+```
+
+### Queue Management
+```
+1. Open build menu on NPC
+2. Select "Build Library"
+3. Choose structure to add to queue
+4. Repeat for additional structures
+5. View queue status and progress
+6. Manage queue (reorder, remove, pause)
+```
+
+### Admin Commands
+```
+# System management
+/architect admin reload
+/architect admin debug on
+/architect admin performance
+
+# NPC management
+/architect admin npcs list
+/architect admin npcs remove_all
+
+# Build management
+/architect admin build rapid
+/architect admin build cancel_all
+```
+
+## Performance Tips
+
+### For Players
+- Keep build queue small (2-3 items max)
+- Use rapid build mode for testing
+- Clear unnecessary NPCs regularly
+- Monitor material requirements
+
+### For Server Admins
+- Enable performance monitoring
+- Use rapid build mode for development
+- Regular system resets
+- Optimize for your server hardware
+
+### Optimization Settings
+```
+Performance Mode: "performance"
+Animation Speed: 15 seconds
+Rapid Build: true (for testing)
+Debug Mode: false (production)
+```
+
+## Troubleshooting Quick Fixes
+
+### Common Issues
+- **NPC not following**: Check emerald in mainhand
+- **Build not starting**: Verify materials and permissions
+- **Commands not working**: Run `/function architect:init`
+- **Performance issues**: Reduce animation speed
+
+### Reset Procedures
+```
+1. Emergency stop: /architect emergency stop
+2. System reset: /architect admin reset
+3. Re-initialize: /function architect:init
+4. Clear NPCs: /architect admin npcs kill
+```
+
+## Safety and Backups
+
+### Important Notes
+- Always backup before major building
+- Test in single-player first
+- Monitor system performance
+- Keep regular world backups
+
+### Recovery Procedures
+- Undo system for recent changes
+- Manual restoration tools
+- Emergency stop for stuck builds
+- System reset for corruption
+
+## Support Resources
+
+### Documentation
+- Structure Costs: Full material requirements
+- Admin Commands: Complete command reference
+- Troubleshooting: Common issues and solutions
+- This guide: Complete setup instructions
+
+### Best Practices
+1. Start with simple structures
+2. Test features individually
+3. Monitor performance regularly
+4. Keep documentation updated
+5. Backup before changes
+
+### Version Information
+- **Pack Version**: 1.0.0
+- **Minecraft Version**: Bedrock 1.21.0+
+- **Last Updated**: [Current Date]
+- **Compatibility**: Full Bedrock Edition support
+
+## License and Credits
+
+### Credits
+- Developed for Minecraft Bedrock Edition
+- Uses vanilla Minecraft mechanics
+- Compatible with other behavior packs
+- Community feedback and testing
+
+### Usage Rights
+- Personal and educational use
+- Modification allowed for personal use
+- Distribution with attribution
+- No commercial use without permission
+
+### Support
+- Community-driven development
+- GitHub repository for issues
+- Documentation maintained by contributors
+- Regular updates and improvements
+
+---
+
+For additional help, consult the ADMIN_COMMANDS.txt and TROUBLESHOOTING.txt files in the documentation folder.
