@@ -1,0 +1,25 @@
+# Architect NPC Data Pack - Build Library Menu Page 2
+
+tellraw @s [{"text":"\n"},{"text":"===== BUILD LIBRARY (2/2) =====","color":"green","bold":true}]
+tellraw @s [{"text":""}]
+tellraw @s [{"text":"--- Industrial ---","color":"dark_aqua"}]
+tellraw @s [{"text":"[10] ","color":"yellow"},{"text":"XP Grinder (25x25x26) - 80 emeralds","color":"white","clickEvent":{"action":"run_command","value":"/trigger architect_build set 10"}}]
+tellraw @s [{"text":"[11] ","color":"yellow"},{"text":"Smeltery (17x17x16) - 60 emeralds","color":"white","clickEvent":{"action":"run_command","value":"/trigger architect_build set 11"}}]
+tellraw @s [{"text":"[12] ","color":"yellow"},{"text":"Storage Unit (13x13x12) - 40 emeralds","color":"white","clickEvent":{"action":"run_command","value":"/trigger architect_build set 12"}}]
+tellraw @s [{"text":"[13] ","color":"yellow"},{"text":"Brewery (15x15x17) - 55 emeralds","color":"white","clickEvent":{"action":"run_command","value":"/trigger architect_build set 13"}}]
+tellraw @s [{"text":""}]
+tellraw @s [{"text":"--- Decorative ---","color":"gold"}]
+tellraw @s [{"text":"[14] ","color":"yellow"},{"text":"Village Extension (25x25x20) - 70 emeralds","color":"white","clickEvent":{"action":"run_command","value":"/trigger architect_build set 14"}}]
+tellraw @s [{"text":"[15] ","color":"yellow"},{"text":"Fountain (17x17x11) - 35 emeralds","color":"white","clickEvent":{"action":"run_command","value":"/trigger architect_build set 15"}}]
+tellraw @s [{"text":"[16] ","color":"yellow"},{"text":"Tower (15x15x65) - 85 emeralds","color":"white","clickEvent":{"action":"run_command","value":"/trigger architect_build set 16"}}]
+tellraw @s [{"text":"[17] ","color":"yellow"},{"text":"Dock (22x22x18) - 60 emeralds","color":"white","clickEvent":{"action":"run_command","value":"/trigger architect_build set 17"}}]
+tellraw @s [{"text":""}]
+tellraw @s [{"text":"--- Game Mechanics ---","color":"red"}]
+tellraw @s [{"text":"[18] ","color":"yellow"},{"text":"Enchanting Room (17x17x13) - 65 emeralds","color":"white","clickEvent":{"action":"run_command","value":"/trigger architect_build set 18"}}]
+tellraw @s [{"text":"[19] ","color":"yellow"},{"text":"Nether Portal Hub (15x15x12) - 50 emeralds","color":"white","clickEvent":{"action":"run_command","value":"/trigger architect_build set 19"}}]
+tellraw @s [{"text":""}]
+tellraw @s [{"text":"[9] ","color":"yellow"},{"text":"Previous Page","color":"green","clickEvent":{"action":"run_command","value":"/trigger architect_menu set 1"}}]
+tellraw @s [{"text":"[0] ","color":"red"},{"text":"Back","color":"gray","clickEvent":{"action":"run_command","value":"/trigger architect_menu set 0"}}]
+tellraw @s [{"text":"===============================","color":"green"}]
+
+scoreboard players set @s architect_menu 0
